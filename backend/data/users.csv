@@ -1,0 +1,54 @@
+id,email,name,role,created_at
+1,demo@finsight.app,Alex Morgan (Demo User),USER,2026-08-26 10:50:50.768656
+2,saver@finsight.app,Aarav Patel (Excellent Saver),USER,2026-08-26 10:50:51.193001
+3,spender@finsight.app,Rohan Sharma (Average Spender),USER,2026-08-26 10:50:51.687407
+4,highspender@finsight.app,Vikram Mehra (High Spender),USER,2026-08-26 10:50:52.052652
+5,subheavy@finsight.app,Ananya Iyer (Subscription Heavy),USER,2026-08-26 10:50:52.524159
+6,freelancer@finsight.app,Priya Nair (Irregular Income),USER,2026-08-26 10:50:52.962341
+7,growth@finsight.app,Karan Verma (High Growth Tech),USER,2026-08-26 10:50:53.358416
+8,investor@finsight.app,Siddharth Rao (Investment Focused),USER,2026-08-26 10:50:53.726543
+9,user1@benchmark.finsight.app,Synthetic User 01,USER,2026-08-26 10:50:54.093374
+10,user2@benchmark.finsight.app,Synthetic User 02,USER,2026-08-26 10:50:54.443355
+11,user3@benchmark.finsight.app,Synthetic User 03,USER,2026-08-26 10:50:54.826612
+12,user4@benchmark.finsight.app,Synthetic User 04,USER,2026-08-26 10:50:55.226595
+13,user5@benchmark.finsight.app,Synthetic User 05,USER,2026-08-26 10:50:55.568620
+14,user6@benchmark.finsight.app,Synthetic User 06,USER,2026-08-26 10:50:55.976013
+15,user7@benchmark.finsight.app,Synthetic User 07,USER,2026-08-26 10:50:56.326672
+16,user8@benchmark.finsight.app,Synthetic User 08,USER,2026-08-26 10:50:56.672228
+17,user9@benchmark.finsight.app,Synthetic User 09,USER,2026-08-26 10:50:57.010501
+18,user10@benchmark.finsight.app,Synthetic User 10,USER,2026-08-26 10:50:57.411799
+19,user11@benchmark.finsight.app,Synthetic User 11,USER,2026-08-26 10:50:57.814968
+20,user12@benchmark.finsight.app,Synthetic User 12,USER,2026-08-26 10:50:58.217732
+21,user13@benchmark.finsight.app,Synthetic User 13,USER,2026-08-26 10:50:58.586264
+22,user14@benchmark.finsight.app,Synthetic User 14,USER,2026-08-26 10:50:58.989281
+23,user15@benchmark.finsight.app,Synthetic User 15,USER,2026-08-26 10:50:59.409840
+24,user16@benchmark.finsight.app,Synthetic User 16,USER,2026-08-26 10:50:59.793175
+25,user17@benchmark.finsight.app,Synthetic User 17,USER,2026-08-26 10:51:00.189862
+26,user18@benchmark.finsight.app,Synthetic User 18,USER,2026-08-26 10:51:00.593092
+27,user19@benchmark.finsight.app,Synthetic User 19,USER,2026-08-26 10:51:00.975821
+28,user20@benchmark.finsight.app,Synthetic User 20,USER,2026-08-26 10:51:01.326431
+29,user21@benchmark.finsight.app,Synthetic User 21,USER,2026-08-26 10:51:01.659753
+30,user22@benchmark.finsight.app,Synthetic User 22,USER,2026-08-26 10:51:02.009250
+31,user23@benchmark.finsight.app,Synthetic User 23,USER,2026-08-26 10:51:02.359493
+32,user24@benchmark.finsight.app,Synthetic User 24,USER,2026-08-26 10:51:02.762224
+33,user25@benchmark.finsight.app,Synthetic User 25,USER,2026-08-26 10:51:03.126201
+34,user26@benchmark.finsight.app,Synthetic User 26,USER,2026-08-26 10:51:03.492926
+35,user27@benchmark.finsight.app,Synthetic User 27,USER,2026-08-26 10:51:03.924781
+36,user28@benchmark.finsight.app,Synthetic User 28,USER,2026-08-26 10:51:04.274807
+37,user29@benchmark.finsight.app,Synthetic User 29,USER,2026-08-26 10:51:04.626311
+38,user30@benchmark.finsight.app,Synthetic User 30,USER,2026-08-26 10:51:04.978339
+39,user31@benchmark.finsight.app,Synthetic User 31,USER,2026-08-26 10:51:05.329725
+40,user32@benchmark.finsight.app,Synthetic User 32,USER,2026-08-26 10:51:05.704688
+41,user33@benchmark.finsight.app,Synthetic User 33,USER,2026-08-26 10:51:06.092453
+42,user34@benchmark.finsight.app,Synthetic User 34,USER,2026-08-26 10:51:06.492907
+43,user35@benchmark.finsight.app,Synthetic User 35,USER,2026-08-26 10:51:06.892858
+44,user36@benchmark.finsight.app,Synthetic User 36,USER,2026-08-26 10:51:07.241324
+45,user37@benchmark.finsight.app,Synthetic User 37,USER,2026-08-26 10:51:07.643096
+46,user38@benchmark.finsight.app,Synthetic User 38,USER,2026-08-26 10:51:08.026107
+47,user39@benchmark.finsight.app,Synthetic User 39,USER,2026-08-26 10:51:08.417038
+48,user40@benchmark.finsight.app,Synthetic User 40,USER,2026-08-26 10:51:08.776891
+49,user41@benchmark.finsight.app,Synthetic User 41,USER,2026-08-26 10:51:09.126158
+50,user42@benchmark.finsight.app,Synthetic User 42,USER,2026-08-26 10:51:09.509492
+51,user43@benchmark.finsight.app,Synthetic User 43,USER,2026-08-26 10:51:09.877443
+52,user44@benchmark.finsight.app,Synthetic User 44,USER,2026-08-26 10:51:10.229949
+53,user45@benchmark.finsight.app,Synthetic User 45,USER,2026-08-26 10:51:10.586022

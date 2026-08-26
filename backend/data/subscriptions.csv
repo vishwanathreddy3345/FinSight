@@ -1,0 +1,569 @@
+id,user_id,merchant,amount,billing_cycle,next_billing_date,category,status
+1,1,Google One 2TB Cloud,650.0,MONTHLY,2026-08-30,Utilities,ACTIVE
+2,1,Amazon Prime Annual,1499.0,YEARLY,2026-09-19,Entertainment,ACTIVE
+3,1,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-13,Entertainment,ACTIVE
+4,1,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-01,Education,PAUSED
+5,1,Headspace Mindfulness,1499.0,YEARLY,2026-08-31,Healthcare,ACTIVE
+6,1,Disney+ Hotstar Super,899.0,YEARLY,2026-09-04,Entertainment,ACTIVE
+7,1,The Economist Digital,3500.0,YEARLY,2026-09-21,Education,ACTIVE
+8,1,GitHub Copilot Individual,850.0,MONTHLY,2026-09-19,Education,PAUSED
+9,1,Spotify Premium Duo,179.0,MONTHLY,2026-09-02,Entertainment,ACTIVE
+10,1,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-05,Healthcare,ACTIVE
+11,1,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-08,Food,ACTIVE
+12,1,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-05,Utilities,ACTIVE
+13,1,YouTube Premium,189.0,MONTHLY,2026-09-01,Entertainment,ACTIVE
+14,1,Netflix Standard HD (Secondary Account),499.0,MONTHLY,2026-09-07,Entertainment,ACTIVE
+15,2,Spotify Premium Duo,179.0,MONTHLY,2026-09-18,Entertainment,ACTIVE
+16,2,Swiggy One Membership,299.0,MONTHLY,2026-09-18,Food,ACTIVE
+17,2,Disney+ Hotstar Super,899.0,YEARLY,2026-09-03,Entertainment,ACTIVE
+18,2,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-12,Education,ACTIVE
+19,2,GitHub Copilot Individual,850.0,MONTHLY,2026-09-22,Education,ACTIVE
+20,2,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-29,Healthcare,ACTIVE
+21,2,Headspace Mindfulness,1499.0,YEARLY,2026-09-22,Healthcare,CANCELLED
+22,2,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-23,Utilities,ACTIVE
+23,2,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-04,Entertainment,ACTIVE
+24,2,Google One 2TB Cloud,650.0,MONTHLY,2026-08-29,Utilities,ACTIVE
+25,2,Amazon Prime Annual,1499.0,YEARLY,2026-08-29,Entertainment,ACTIVE
+26,2,The Economist Digital,3500.0,YEARLY,2026-08-28,Education,ACTIVE
+27,2,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-22,Food,ACTIVE
+28,3,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-21,Entertainment,ACTIVE
+29,3,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-13,Utilities,ACTIVE
+30,3,YouTube Premium,189.0,MONTHLY,2026-09-13,Entertainment,ACTIVE
+31,3,Google One 2TB Cloud,650.0,MONTHLY,2026-09-12,Utilities,CANCELLED
+32,3,Headspace Mindfulness,1499.0,YEARLY,2026-09-20,Healthcare,ACTIVE
+33,3,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-20,Healthcare,ACTIVE
+34,3,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-23,Food,ACTIVE
+35,3,The Economist Digital,3500.0,YEARLY,2026-09-04,Education,ACTIVE
+36,4,Google One 2TB Cloud,650.0,MONTHLY,2026-09-22,Utilities,ACTIVE
+37,4,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-07,Utilities,ACTIVE
+38,4,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-20,Food,ACTIVE
+39,4,GitHub Copilot Individual,850.0,MONTHLY,2026-09-23,Education,ACTIVE
+40,4,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-21,Entertainment,ACTIVE
+41,4,Amazon Prime Annual,1499.0,YEARLY,2026-09-16,Entertainment,ACTIVE
+42,4,YouTube Premium,189.0,MONTHLY,2026-09-20,Entertainment,ACTIVE
+43,4,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-08-31,Education,ACTIVE
+44,4,Disney+ Hotstar Super,899.0,YEARLY,2026-09-18,Entertainment,PAUSED
+45,5,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-18,Food,ACTIVE
+46,5,Amazon Prime Annual,1499.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+47,5,Disney+ Hotstar Super,899.0,YEARLY,2026-08-31,Entertainment,ACTIVE
+48,5,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-19,Education,ACTIVE
+49,5,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-11,Entertainment,ACTIVE
+50,5,GitHub Copilot Individual,850.0,MONTHLY,2026-08-30,Education,ACTIVE
+51,5,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-20,Healthcare,ACTIVE
+52,5,Apple iCloud+ 200GB,219.0,MONTHLY,2026-08-28,Utilities,ACTIVE
+53,5,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+54,5,Spotify Premium Duo,179.0,MONTHLY,2026-09-07,Entertainment,ACTIVE
+55,5,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-09,Utilities,ACTIVE
+56,6,GitHub Copilot Individual,850.0,MONTHLY,2026-09-12,Education,PAUSED
+57,6,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-19,Utilities,ACTIVE
+58,6,YouTube Premium,189.0,MONTHLY,2026-09-17,Entertainment,ACTIVE
+59,6,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-23,Utilities,ACTIVE
+60,6,Spotify Premium Duo,179.0,MONTHLY,2026-09-13,Entertainment,ACTIVE
+61,6,Netflix 4K Premium Plan,649.0,MONTHLY,2026-08-28,Entertainment,ACTIVE
+62,6,Google One 2TB Cloud,650.0,MONTHLY,2026-09-06,Utilities,CANCELLED
+63,6,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-15,Entertainment,ACTIVE
+64,6,Disney+ Hotstar Super,899.0,YEARLY,2026-09-04,Entertainment,ACTIVE
+65,6,The Economist Digital,3500.0,YEARLY,2026-09-20,Education,ACTIVE
+66,6,Amazon Prime Annual,1499.0,YEARLY,2026-08-28,Entertainment,ACTIVE
+67,6,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-04,Food,ACTIVE
+68,6,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-14,Healthcare,ACTIVE
+69,6,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-08-31,Education,ACTIVE
+70,7,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-05,Healthcare,ACTIVE
+71,7,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-23,Food,PAUSED
+72,7,The Economist Digital,3500.0,YEARLY,2026-09-11,Education,ACTIVE
+73,7,Netflix 4K Premium Plan,649.0,MONTHLY,2026-08-31,Entertainment,ACTIVE
+74,7,YouTube Premium,189.0,MONTHLY,2026-09-19,Entertainment,ACTIVE
+75,7,GitHub Copilot Individual,850.0,MONTHLY,2026-09-22,Education,ACTIVE
+76,7,Headspace Mindfulness,1499.0,YEARLY,2026-09-22,Healthcare,ACTIVE
+77,7,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-14,Entertainment,ACTIVE
+78,7,Swiggy One Membership,299.0,MONTHLY,2026-09-17,Food,ACTIVE
+79,7,Disney+ Hotstar Super,899.0,YEARLY,2026-09-20,Entertainment,ACTIVE
+80,7,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-21,Education,ACTIVE
+81,7,Spotify Premium Duo,179.0,MONTHLY,2026-09-12,Entertainment,ACTIVE
+82,7,Amazon Prime Annual,1499.0,YEARLY,2026-09-15,Entertainment,ACTIVE
+83,8,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-15,Entertainment,ACTIVE
+84,8,YouTube Premium,189.0,MONTHLY,2026-09-13,Entertainment,ACTIVE
+85,8,Amazon Prime Annual,1499.0,YEARLY,2026-09-22,Entertainment,ACTIVE
+86,8,Headspace Mindfulness,1499.0,YEARLY,2026-09-15,Healthcare,ACTIVE
+87,8,Swiggy One Membership,299.0,MONTHLY,2026-09-09,Food,ACTIVE
+88,8,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-15,Healthcare,ACTIVE
+89,8,GitHub Copilot Individual,850.0,MONTHLY,2026-08-29,Education,ACTIVE
+90,8,Blinkit Delivery Pass,99.0,MONTHLY,2026-08-28,Food,ACTIVE
+91,8,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-10,Utilities,ACTIVE
+92,8,Disney+ Hotstar Super,899.0,YEARLY,2026-09-14,Entertainment,ACTIVE
+93,8,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-03,Entertainment,PAUSED
+94,8,Google One 2TB Cloud,650.0,MONTHLY,2026-09-21,Utilities,ACTIVE
+95,9,Blinkit Delivery Pass,99.0,MONTHLY,2026-08-29,Food,ACTIVE
+96,9,GitHub Copilot Individual,850.0,MONTHLY,2026-09-09,Education,ACTIVE
+97,9,Spotify Premium Duo,179.0,MONTHLY,2026-09-14,Entertainment,ACTIVE
+98,9,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-23,Entertainment,ACTIVE
+99,9,Disney+ Hotstar Super,899.0,YEARLY,2026-09-23,Entertainment,ACTIVE
+100,9,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-08-30,Education,ACTIVE
+101,9,Google One 2TB Cloud,650.0,MONTHLY,2026-09-08,Utilities,ACTIVE
+102,9,Airtel Xstream Fiber,1199.0,MONTHLY,2026-08-31,Utilities,ACTIVE
+103,10,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-13,Utilities,ACTIVE
+104,10,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-07,Utilities,ACTIVE
+105,10,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-02,Food,ACTIVE
+106,10,Amazon Prime Annual,1499.0,YEARLY,2026-08-28,Entertainment,ACTIVE
+107,10,The Economist Digital,3500.0,YEARLY,2026-09-17,Education,ACTIVE
+108,10,Headspace Mindfulness,1499.0,YEARLY,2026-09-22,Healthcare,ACTIVE
+109,10,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-19,Entertainment,PAUSED
+110,10,YouTube Premium,189.0,MONTHLY,2026-09-08,Entertainment,ACTIVE
+111,10,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-18,Entertainment,ACTIVE
+112,10,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-02,Healthcare,ACTIVE
+113,10,GitHub Copilot Individual,850.0,MONTHLY,2026-09-20,Education,CANCELLED
+114,10,Disney+ Hotstar Super,899.0,YEARLY,2026-09-18,Entertainment,ACTIVE
+115,10,Google One 2TB Cloud,650.0,MONTHLY,2026-08-30,Utilities,ACTIVE
+116,11,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-22,Education,ACTIVE
+117,11,YouTube Premium,189.0,MONTHLY,2026-09-01,Entertainment,ACTIVE
+118,11,Disney+ Hotstar Super,899.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+119,11,Spotify Premium Duo,179.0,MONTHLY,2026-09-15,Entertainment,ACTIVE
+120,11,Headspace Mindfulness,1499.0,YEARLY,2026-09-05,Healthcare,ACTIVE
+121,11,Google One 2TB Cloud,650.0,MONTHLY,2026-09-08,Utilities,ACTIVE
+122,11,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-06,Healthcare,CANCELLED
+123,11,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-20,Entertainment,ACTIVE
+124,11,Amazon Prime Annual,1499.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+125,11,The Economist Digital,3500.0,YEARLY,2026-09-21,Education,ACTIVE
+126,11,GitHub Copilot Individual,850.0,MONTHLY,2026-09-16,Education,ACTIVE
+127,11,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-14,Utilities,ACTIVE
+128,11,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-19,Utilities,ACTIVE
+129,12,The Economist Digital,3500.0,YEARLY,2026-09-12,Education,ACTIVE
+130,12,Spotify Premium Duo,179.0,MONTHLY,2026-09-09,Entertainment,ACTIVE
+131,12,Google One 2TB Cloud,650.0,MONTHLY,2026-09-07,Utilities,ACTIVE
+132,12,Headspace Mindfulness,1499.0,YEARLY,2026-09-23,Healthcare,ACTIVE
+133,12,Disney+ Hotstar Super,899.0,YEARLY,2026-09-14,Entertainment,PAUSED
+134,12,Swiggy One Membership,299.0,MONTHLY,2026-08-30,Food,ACTIVE
+135,12,Amazon Prime Annual,1499.0,YEARLY,2026-08-28,Entertainment,ACTIVE
+136,12,GitHub Copilot Individual,850.0,MONTHLY,2026-09-19,Education,ACTIVE
+137,12,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-04,Entertainment,CANCELLED
+138,12,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-31,Healthcare,CANCELLED
+139,12,YouTube Premium,189.0,MONTHLY,2026-09-13,Entertainment,ACTIVE
+140,13,Swiggy One Membership,299.0,MONTHLY,2026-09-18,Food,ACTIVE
+141,13,YouTube Premium,189.0,MONTHLY,2026-09-03,Entertainment,PAUSED
+142,13,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-02,Utilities,ACTIVE
+143,13,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-20,Healthcare,ACTIVE
+144,13,Disney+ Hotstar Super,899.0,YEARLY,2026-09-16,Entertainment,ACTIVE
+145,13,Spotify Premium Duo,179.0,MONTHLY,2026-09-16,Entertainment,ACTIVE
+146,13,GitHub Copilot Individual,850.0,MONTHLY,2026-09-02,Education,ACTIVE
+147,13,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-05,Education,ACTIVE
+148,13,The Economist Digital,3500.0,YEARLY,2026-09-08,Education,ACTIVE
+149,14,Headspace Mindfulness,1499.0,YEARLY,2026-09-06,Healthcare,ACTIVE
+150,14,The Economist Digital,3500.0,YEARLY,2026-09-23,Education,ACTIVE
+151,14,Disney+ Hotstar Super,899.0,YEARLY,2026-09-18,Entertainment,ACTIVE
+152,14,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-23,Food,ACTIVE
+153,14,Swiggy One Membership,299.0,MONTHLY,2026-09-06,Food,ACTIVE
+154,14,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-09,Utilities,ACTIVE
+155,14,Amazon Prime Annual,1499.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+156,14,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-15,Healthcare,ACTIVE
+157,14,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-01,Education,ACTIVE
+158,14,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-18,Utilities,ACTIVE
+159,14,PlayStation Plus Deluxe,4999.0,YEARLY,2026-08-31,Entertainment,ACTIVE
+160,14,Spotify Premium Duo,179.0,MONTHLY,2026-09-10,Entertainment,ACTIVE
+161,14,GitHub Copilot Individual,850.0,MONTHLY,2026-09-14,Education,ACTIVE
+162,15,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-14,Entertainment,ACTIVE
+163,15,Google One 2TB Cloud,650.0,MONTHLY,2026-09-21,Utilities,ACTIVE
+164,15,Spotify Premium Duo,179.0,MONTHLY,2026-08-28,Entertainment,ACTIVE
+165,15,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-02,Education,ACTIVE
+166,15,Amazon Prime Annual,1499.0,YEARLY,2026-08-30,Entertainment,ACTIVE
+167,15,Apple iCloud+ 200GB,219.0,MONTHLY,2026-08-30,Utilities,PAUSED
+168,15,GitHub Copilot Individual,850.0,MONTHLY,2026-09-09,Education,ACTIVE
+169,15,YouTube Premium,189.0,MONTHLY,2026-09-22,Entertainment,PAUSED
+170,15,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-19,Entertainment,ACTIVE
+171,16,Headspace Mindfulness,1499.0,YEARLY,2026-09-02,Healthcare,ACTIVE
+172,16,Google One 2TB Cloud,650.0,MONTHLY,2026-09-21,Utilities,ACTIVE
+173,16,Airtel Xstream Fiber,1199.0,MONTHLY,2026-08-31,Utilities,ACTIVE
+174,16,Spotify Premium Duo,179.0,MONTHLY,2026-09-03,Entertainment,ACTIVE
+175,16,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-01,Entertainment,ACTIVE
+176,16,Amazon Prime Annual,1499.0,YEARLY,2026-09-21,Entertainment,ACTIVE
+177,16,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-06,Entertainment,ACTIVE
+178,16,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-12,Healthcare,ACTIVE
+179,17,Apple iCloud+ 200GB,219.0,MONTHLY,2026-08-29,Utilities,ACTIVE
+180,17,PlayStation Plus Deluxe,4999.0,YEARLY,2026-08-30,Entertainment,ACTIVE
+181,17,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-13,Education,ACTIVE
+182,17,Disney+ Hotstar Super,899.0,YEARLY,2026-08-31,Entertainment,ACTIVE
+183,17,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-12,Entertainment,PAUSED
+184,17,Spotify Premium Duo,179.0,MONTHLY,2026-09-09,Entertainment,ACTIVE
+185,17,Amazon Prime Annual,1499.0,YEARLY,2026-09-10,Entertainment,PAUSED
+186,17,The Economist Digital,3500.0,YEARLY,2026-09-18,Education,ACTIVE
+187,17,GitHub Copilot Individual,850.0,MONTHLY,2026-09-03,Education,ACTIVE
+188,17,Headspace Mindfulness,1499.0,YEARLY,2026-08-31,Healthcare,ACTIVE
+189,17,Google One 2TB Cloud,650.0,MONTHLY,2026-09-16,Utilities,ACTIVE
+190,17,Airtel Xstream Fiber,1199.0,MONTHLY,2026-08-29,Utilities,ACTIVE
+191,17,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-03,Healthcare,ACTIVE
+192,17,Swiggy One Membership,299.0,MONTHLY,2026-09-12,Food,ACTIVE
+193,18,The Economist Digital,3500.0,YEARLY,2026-09-19,Education,ACTIVE
+194,18,Google One 2TB Cloud,650.0,MONTHLY,2026-09-09,Utilities,ACTIVE
+195,18,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-16,Healthcare,ACTIVE
+196,18,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-08-31,Education,ACTIVE
+197,18,Disney+ Hotstar Super,899.0,YEARLY,2026-09-23,Entertainment,ACTIVE
+198,18,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-16,Food,ACTIVE
+199,18,Spotify Premium Duo,179.0,MONTHLY,2026-09-13,Entertainment,ACTIVE
+200,18,Headspace Mindfulness,1499.0,YEARLY,2026-09-05,Healthcare,CANCELLED
+201,18,GitHub Copilot Individual,850.0,MONTHLY,2026-09-20,Education,ACTIVE
+202,19,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-21,Healthcare,ACTIVE
+203,19,Spotify Premium Duo,179.0,MONTHLY,2026-09-17,Entertainment,ACTIVE
+204,19,GitHub Copilot Individual,850.0,MONTHLY,2026-09-15,Education,ACTIVE
+205,19,Disney+ Hotstar Super,899.0,YEARLY,2026-09-19,Entertainment,ACTIVE
+206,19,Netflix 4K Premium Plan,649.0,MONTHLY,2026-08-31,Entertainment,ACTIVE
+207,19,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-11,Utilities,ACTIVE
+208,19,Google One 2TB Cloud,650.0,MONTHLY,2026-09-02,Utilities,ACTIVE
+209,19,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-19,Education,ACTIVE
+210,19,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-16,Food,ACTIVE
+211,20,Disney+ Hotstar Super,899.0,YEARLY,2026-09-02,Entertainment,ACTIVE
+212,20,Swiggy One Membership,299.0,MONTHLY,2026-09-04,Food,ACTIVE
+213,20,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-22,Utilities,ACTIVE
+214,20,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-02,Utilities,ACTIVE
+215,20,Headspace Mindfulness,1499.0,YEARLY,2026-09-02,Healthcare,CANCELLED
+216,20,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-02,Healthcare,ACTIVE
+217,20,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-06,Entertainment,ACTIVE
+218,20,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-15,Entertainment,ACTIVE
+219,20,Amazon Prime Annual,1499.0,YEARLY,2026-09-07,Entertainment,ACTIVE
+220,21,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-12,Entertainment,CANCELLED
+221,21,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-01,Utilities,ACTIVE
+222,21,GitHub Copilot Individual,850.0,MONTHLY,2026-09-09,Education,ACTIVE
+223,21,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-12,Utilities,ACTIVE
+224,21,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-15,Education,ACTIVE
+225,21,Amazon Prime Annual,1499.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+226,21,Blinkit Delivery Pass,99.0,MONTHLY,2026-08-30,Food,ACTIVE
+227,21,Disney+ Hotstar Super,899.0,YEARLY,2026-09-14,Entertainment,ACTIVE
+228,21,Google One 2TB Cloud,650.0,MONTHLY,2026-09-10,Utilities,ACTIVE
+229,22,The Economist Digital,3500.0,YEARLY,2026-09-20,Education,ACTIVE
+230,22,GitHub Copilot Individual,850.0,MONTHLY,2026-09-09,Education,ACTIVE
+231,22,Disney+ Hotstar Super,899.0,YEARLY,2026-08-28,Entertainment,ACTIVE
+232,22,Netflix 4K Premium Plan,649.0,MONTHLY,2026-08-30,Entertainment,ACTIVE
+233,22,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-18,Entertainment,ACTIVE
+234,22,Headspace Mindfulness,1499.0,YEARLY,2026-09-06,Healthcare,ACTIVE
+235,22,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-18,Food,ACTIVE
+236,22,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-16,Utilities,ACTIVE
+237,22,YouTube Premium,189.0,MONTHLY,2026-09-16,Entertainment,ACTIVE
+238,22,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-07,Education,ACTIVE
+239,22,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-23,Utilities,ACTIVE
+240,22,Spotify Premium Duo,179.0,MONTHLY,2026-09-13,Entertainment,ACTIVE
+241,22,Swiggy One Membership,299.0,MONTHLY,2026-09-06,Food,ACTIVE
+242,22,Amazon Prime Annual,1499.0,YEARLY,2026-09-17,Entertainment,ACTIVE
+243,23,Disney+ Hotstar Super,899.0,YEARLY,2026-09-23,Entertainment,ACTIVE
+244,23,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-08,Education,PAUSED
+245,23,YouTube Premium,189.0,MONTHLY,2026-08-30,Entertainment,ACTIVE
+246,23,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-21,Utilities,ACTIVE
+247,23,Headspace Mindfulness,1499.0,YEARLY,2026-09-13,Healthcare,ACTIVE
+248,23,Google One 2TB Cloud,650.0,MONTHLY,2026-09-03,Utilities,ACTIVE
+249,23,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-04,Entertainment,PAUSED
+250,23,Amazon Prime Annual,1499.0,YEARLY,2026-09-20,Entertainment,ACTIVE
+251,23,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-14,Entertainment,ACTIVE
+252,24,The Economist Digital,3500.0,YEARLY,2026-09-12,Education,ACTIVE
+253,24,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-03,Entertainment,ACTIVE
+254,24,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-02,Healthcare,ACTIVE
+255,24,Blinkit Delivery Pass,99.0,MONTHLY,2026-08-30,Food,ACTIVE
+256,24,Disney+ Hotstar Super,899.0,YEARLY,2026-08-29,Entertainment,ACTIVE
+257,24,YouTube Premium,189.0,MONTHLY,2026-09-23,Entertainment,ACTIVE
+258,24,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-09,Utilities,ACTIVE
+259,24,Spotify Premium Duo,179.0,MONTHLY,2026-09-17,Entertainment,ACTIVE
+260,25,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-14,Entertainment,ACTIVE
+261,25,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-16,Healthcare,ACTIVE
+262,25,GitHub Copilot Individual,850.0,MONTHLY,2026-09-07,Education,ACTIVE
+263,25,Google One 2TB Cloud,650.0,MONTHLY,2026-09-07,Utilities,ACTIVE
+264,25,Spotify Premium Duo,179.0,MONTHLY,2026-09-12,Entertainment,ACTIVE
+265,25,Amazon Prime Annual,1499.0,YEARLY,2026-09-18,Entertainment,ACTIVE
+266,25,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-14,Food,PAUSED
+267,25,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-23,Utilities,ACTIVE
+268,25,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-19,Entertainment,ACTIVE
+269,25,Disney+ Hotstar Super,899.0,YEARLY,2026-09-17,Entertainment,ACTIVE
+270,26,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-19,Healthcare,ACTIVE
+271,26,Spotify Premium Duo,179.0,MONTHLY,2026-09-22,Entertainment,ACTIVE
+272,26,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-12,Entertainment,ACTIVE
+273,26,GitHub Copilot Individual,850.0,MONTHLY,2026-09-13,Education,ACTIVE
+274,26,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-06,Education,ACTIVE
+275,26,Headspace Mindfulness,1499.0,YEARLY,2026-09-06,Healthcare,ACTIVE
+276,26,The Economist Digital,3500.0,YEARLY,2026-09-18,Education,ACTIVE
+277,26,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-09,Utilities,ACTIVE
+278,26,Disney+ Hotstar Super,899.0,YEARLY,2026-09-21,Entertainment,ACTIVE
+279,26,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-07,Utilities,ACTIVE
+280,26,Amazon Prime Annual,1499.0,YEARLY,2026-09-14,Entertainment,ACTIVE
+281,27,Google One 2TB Cloud,650.0,MONTHLY,2026-08-30,Utilities,CANCELLED
+282,27,Disney+ Hotstar Super,899.0,YEARLY,2026-08-30,Entertainment,ACTIVE
+283,27,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-07,Education,ACTIVE
+284,27,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-01,Food,ACTIVE
+285,27,Apple iCloud+ 200GB,219.0,MONTHLY,2026-08-29,Utilities,PAUSED
+286,27,The Economist Digital,3500.0,YEARLY,2026-09-17,Education,ACTIVE
+287,27,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-09,Entertainment,ACTIVE
+288,27,YouTube Premium,189.0,MONTHLY,2026-09-09,Entertainment,ACTIVE
+289,27,Amazon Prime Annual,1499.0,YEARLY,2026-09-16,Entertainment,ACTIVE
+290,27,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-30,Healthcare,ACTIVE
+291,27,Swiggy One Membership,299.0,MONTHLY,2026-09-23,Food,ACTIVE
+292,27,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-11,Utilities,CANCELLED
+293,27,GitHub Copilot Individual,850.0,MONTHLY,2026-09-15,Education,ACTIVE
+294,28,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-29,Healthcare,ACTIVE
+295,28,Disney+ Hotstar Super,899.0,YEARLY,2026-09-18,Entertainment,ACTIVE
+296,28,Google One 2TB Cloud,650.0,MONTHLY,2026-09-06,Utilities,ACTIVE
+297,28,YouTube Premium,189.0,MONTHLY,2026-09-03,Entertainment,ACTIVE
+298,28,Spotify Premium Duo,179.0,MONTHLY,2026-09-04,Entertainment,ACTIVE
+299,28,Swiggy One Membership,299.0,MONTHLY,2026-09-07,Food,ACTIVE
+300,28,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-14,Entertainment,ACTIVE
+301,28,The Economist Digital,3500.0,YEARLY,2026-09-13,Education,ACTIVE
+302,29,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-18,Utilities,ACTIVE
+303,29,YouTube Premium,189.0,MONTHLY,2026-09-22,Entertainment,PAUSED
+304,29,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-17,Healthcare,ACTIVE
+305,29,Spotify Premium Duo,179.0,MONTHLY,2026-08-28,Entertainment,PAUSED
+306,29,Disney+ Hotstar Super,899.0,YEARLY,2026-09-22,Entertainment,ACTIVE
+307,29,GitHub Copilot Individual,850.0,MONTHLY,2026-09-10,Education,ACTIVE
+308,29,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-05,Entertainment,ACTIVE
+309,29,Amazon Prime Annual,1499.0,YEARLY,2026-09-11,Entertainment,PAUSED
+310,29,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-21,Utilities,ACTIVE
+311,29,Google One 2TB Cloud,650.0,MONTHLY,2026-09-15,Utilities,ACTIVE
+312,29,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-01,Education,ACTIVE
+313,29,Headspace Mindfulness,1499.0,YEARLY,2026-08-30,Healthcare,ACTIVE
+314,29,The Economist Digital,3500.0,YEARLY,2026-08-28,Education,ACTIVE
+315,29,Swiggy One Membership,299.0,MONTHLY,2026-09-02,Food,ACTIVE
+316,30,Swiggy One Membership,299.0,MONTHLY,2026-09-06,Food,ACTIVE
+317,30,The Economist Digital,3500.0,YEARLY,2026-09-19,Education,ACTIVE
+318,30,Spotify Premium Duo,179.0,MONTHLY,2026-08-30,Entertainment,ACTIVE
+319,30,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-01,Utilities,CANCELLED
+320,30,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-19,Education,ACTIVE
+321,30,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-10,Entertainment,ACTIVE
+322,30,Headspace Mindfulness,1499.0,YEARLY,2026-09-01,Healthcare,ACTIVE
+323,30,GitHub Copilot Individual,850.0,MONTHLY,2026-09-16,Education,ACTIVE
+324,30,Google One 2TB Cloud,650.0,MONTHLY,2026-09-21,Utilities,ACTIVE
+325,30,Blinkit Delivery Pass,99.0,MONTHLY,2026-08-29,Food,ACTIVE
+326,30,Amazon Prime Annual,1499.0,YEARLY,2026-09-01,Entertainment,ACTIVE
+327,31,YouTube Premium,189.0,MONTHLY,2026-09-09,Entertainment,ACTIVE
+328,31,Apple iCloud+ 200GB,219.0,MONTHLY,2026-08-31,Utilities,ACTIVE
+329,31,The Economist Digital,3500.0,YEARLY,2026-09-06,Education,ACTIVE
+330,31,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-21,Entertainment,ACTIVE
+331,31,Swiggy One Membership,299.0,MONTHLY,2026-09-03,Food,ACTIVE
+332,31,Airtel Xstream Fiber,1199.0,MONTHLY,2026-08-31,Utilities,ACTIVE
+333,31,Blinkit Delivery Pass,99.0,MONTHLY,2026-08-29,Food,ACTIVE
+334,31,Amazon Prime Annual,1499.0,YEARLY,2026-09-12,Entertainment,ACTIVE
+335,31,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-29,Healthcare,ACTIVE
+336,31,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-11,Entertainment,ACTIVE
+337,31,Disney+ Hotstar Super,899.0,YEARLY,2026-09-06,Entertainment,ACTIVE
+338,31,Headspace Mindfulness,1499.0,YEARLY,2026-08-28,Healthcare,ACTIVE
+339,32,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-01,Food,CANCELLED
+340,32,Disney+ Hotstar Super,899.0,YEARLY,2026-09-04,Entertainment,ACTIVE
+341,32,GitHub Copilot Individual,850.0,MONTHLY,2026-09-07,Education,ACTIVE
+342,32,Spotify Premium Duo,179.0,MONTHLY,2026-09-04,Entertainment,ACTIVE
+343,32,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-12,Utilities,ACTIVE
+344,32,Apple iCloud+ 200GB,219.0,MONTHLY,2026-08-31,Utilities,ACTIVE
+345,32,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-06,Entertainment,ACTIVE
+346,32,Headspace Mindfulness,1499.0,YEARLY,2026-08-28,Healthcare,ACTIVE
+347,32,YouTube Premium,189.0,MONTHLY,2026-09-17,Entertainment,ACTIVE
+348,32,Swiggy One Membership,299.0,MONTHLY,2026-09-08,Food,ACTIVE
+349,33,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-18,Food,ACTIVE
+350,33,Disney+ Hotstar Super,899.0,YEARLY,2026-09-02,Entertainment,PAUSED
+351,33,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-03,Education,ACTIVE
+352,33,Headspace Mindfulness,1499.0,YEARLY,2026-09-11,Healthcare,ACTIVE
+353,33,The Economist Digital,3500.0,YEARLY,2026-09-03,Education,CANCELLED
+354,33,Google One 2TB Cloud,650.0,MONTHLY,2026-09-01,Utilities,ACTIVE
+355,33,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-09,Healthcare,ACTIVE
+356,33,Swiggy One Membership,299.0,MONTHLY,2026-09-22,Food,ACTIVE
+357,34,Swiggy One Membership,299.0,MONTHLY,2026-09-05,Food,PAUSED
+358,34,YouTube Premium,189.0,MONTHLY,2026-09-15,Entertainment,ACTIVE
+359,34,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-08,Utilities,ACTIVE
+360,34,The Economist Digital,3500.0,YEARLY,2026-09-03,Education,ACTIVE
+361,34,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-07,Food,ACTIVE
+362,34,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-04,Healthcare,PAUSED
+363,34,Netflix 4K Premium Plan,649.0,MONTHLY,2026-08-30,Entertainment,ACTIVE
+364,34,Spotify Premium Duo,179.0,MONTHLY,2026-09-09,Entertainment,ACTIVE
+365,34,Amazon Prime Annual,1499.0,YEARLY,2026-09-15,Entertainment,ACTIVE
+366,34,GitHub Copilot Individual,850.0,MONTHLY,2026-08-29,Education,ACTIVE
+367,34,Headspace Mindfulness,1499.0,YEARLY,2026-09-16,Healthcare,ACTIVE
+368,34,Disney+ Hotstar Super,899.0,YEARLY,2026-09-05,Entertainment,ACTIVE
+369,34,Google One 2TB Cloud,650.0,MONTHLY,2026-09-18,Utilities,ACTIVE
+370,35,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-17,Education,ACTIVE
+371,35,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-13,Utilities,ACTIVE
+372,35,Amazon Prime Annual,1499.0,YEARLY,2026-09-12,Entertainment,ACTIVE
+373,35,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-11,Food,ACTIVE
+374,35,Spotify Premium Duo,179.0,MONTHLY,2026-09-23,Entertainment,ACTIVE
+375,35,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-10,Entertainment,ACTIVE
+376,35,Swiggy One Membership,299.0,MONTHLY,2026-09-06,Food,PAUSED
+377,35,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-30,Healthcare,ACTIVE
+378,36,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-08,Entertainment,ACTIVE
+379,36,The Economist Digital,3500.0,YEARLY,2026-08-29,Education,ACTIVE
+380,36,Disney+ Hotstar Super,899.0,YEARLY,2026-09-13,Entertainment,ACTIVE
+381,36,Google One 2TB Cloud,650.0,MONTHLY,2026-09-10,Utilities,ACTIVE
+382,36,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-02,Education,ACTIVE
+383,36,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-07,Utilities,ACTIVE
+384,36,GitHub Copilot Individual,850.0,MONTHLY,2026-09-19,Education,ACTIVE
+385,36,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-23,Healthcare,ACTIVE
+386,37,Spotify Premium Duo,179.0,MONTHLY,2026-08-28,Entertainment,ACTIVE
+387,37,Headspace Mindfulness,1499.0,YEARLY,2026-09-09,Healthcare,ACTIVE
+388,37,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-16,Healthcare,ACTIVE
+389,37,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-16,Utilities,ACTIVE
+390,37,Disney+ Hotstar Super,899.0,YEARLY,2026-09-22,Entertainment,ACTIVE
+391,37,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-21,Entertainment,ACTIVE
+392,37,The Economist Digital,3500.0,YEARLY,2026-08-29,Education,ACTIVE
+393,37,Airtel Xstream Fiber,1199.0,MONTHLY,2026-08-28,Utilities,ACTIVE
+394,37,GitHub Copilot Individual,850.0,MONTHLY,2026-09-05,Education,ACTIVE
+395,38,The Economist Digital,3500.0,YEARLY,2026-08-29,Education,ACTIVE
+396,38,Amazon Prime Annual,1499.0,YEARLY,2026-09-12,Entertainment,ACTIVE
+397,38,Headspace Mindfulness,1499.0,YEARLY,2026-09-06,Healthcare,ACTIVE
+398,38,YouTube Premium,189.0,MONTHLY,2026-09-19,Entertainment,ACTIVE
+399,38,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-11,Utilities,ACTIVE
+400,38,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-11,Education,ACTIVE
+401,38,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-02,Food,ACTIVE
+402,38,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-03,Healthcare,ACTIVE
+403,38,Swiggy One Membership,299.0,MONTHLY,2026-09-11,Food,ACTIVE
+404,38,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-06,Entertainment,ACTIVE
+405,38,GitHub Copilot Individual,850.0,MONTHLY,2026-09-04,Education,ACTIVE
+406,38,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-23,Entertainment,ACTIVE
+407,38,Spotify Premium Duo,179.0,MONTHLY,2026-09-22,Entertainment,ACTIVE
+408,39,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-04,Healthcare,PAUSED
+409,39,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-18,Entertainment,ACTIVE
+410,39,Google One 2TB Cloud,650.0,MONTHLY,2026-09-04,Utilities,ACTIVE
+411,39,Blinkit Delivery Pass,99.0,MONTHLY,2026-08-30,Food,ACTIVE
+412,39,YouTube Premium,189.0,MONTHLY,2026-09-10,Entertainment,ACTIVE
+413,39,Disney+ Hotstar Super,899.0,YEARLY,2026-09-12,Entertainment,ACTIVE
+414,39,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-21,Education,PAUSED
+415,39,Headspace Mindfulness,1499.0,YEARLY,2026-09-04,Healthcare,ACTIVE
+416,39,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-22,Utilities,ACTIVE
+417,40,GitHub Copilot Individual,850.0,MONTHLY,2026-08-29,Education,ACTIVE
+418,40,PlayStation Plus Deluxe,4999.0,YEARLY,2026-08-31,Entertainment,ACTIVE
+419,40,Spotify Premium Duo,179.0,MONTHLY,2026-08-28,Entertainment,ACTIVE
+420,40,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-05,Education,ACTIVE
+421,40,Apple iCloud+ 200GB,219.0,MONTHLY,2026-08-29,Utilities,ACTIVE
+422,40,Amazon Prime Annual,1499.0,YEARLY,2026-08-29,Entertainment,ACTIVE
+423,40,Netflix 4K Premium Plan,649.0,MONTHLY,2026-08-29,Entertainment,ACTIVE
+424,40,YouTube Premium,189.0,MONTHLY,2026-09-15,Entertainment,ACTIVE
+425,40,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-04,Utilities,ACTIVE
+426,40,The Economist Digital,3500.0,YEARLY,2026-08-29,Education,ACTIVE
+427,41,Swiggy One Membership,299.0,MONTHLY,2026-09-13,Food,ACTIVE
+428,41,Headspace Mindfulness,1499.0,YEARLY,2026-09-01,Healthcare,ACTIVE
+429,41,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-02,Entertainment,ACTIVE
+430,41,The Economist Digital,3500.0,YEARLY,2026-09-11,Education,ACTIVE
+431,41,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-08,Entertainment,ACTIVE
+432,41,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-08,Education,ACTIVE
+433,41,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-23,Utilities,ACTIVE
+434,41,Google One 2TB Cloud,650.0,MONTHLY,2026-09-06,Utilities,ACTIVE
+435,41,Disney+ Hotstar Super,899.0,YEARLY,2026-09-01,Entertainment,ACTIVE
+436,41,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-12,Utilities,ACTIVE
+437,41,GitHub Copilot Individual,850.0,MONTHLY,2026-08-28,Education,ACTIVE
+438,41,YouTube Premium,189.0,MONTHLY,2026-09-03,Entertainment,ACTIVE
+439,41,Amazon Prime Annual,1499.0,YEARLY,2026-09-08,Entertainment,ACTIVE
+440,41,Spotify Premium Duo,179.0,MONTHLY,2026-09-10,Entertainment,ACTIVE
+441,42,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-08,Education,ACTIVE
+442,42,Amazon Prime Annual,1499.0,YEARLY,2026-09-13,Entertainment,ACTIVE
+443,42,Swiggy One Membership,299.0,MONTHLY,2026-09-05,Food,ACTIVE
+444,42,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+445,42,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-06,Food,ACTIVE
+446,42,Spotify Premium Duo,179.0,MONTHLY,2026-08-28,Entertainment,ACTIVE
+447,42,Google One 2TB Cloud,650.0,MONTHLY,2026-09-19,Utilities,ACTIVE
+448,42,GitHub Copilot Individual,850.0,MONTHLY,2026-09-07,Education,ACTIVE
+449,42,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-12,Entertainment,ACTIVE
+450,42,Disney+ Hotstar Super,899.0,YEARLY,2026-09-04,Entertainment,ACTIVE
+451,43,Spotify Premium Duo,179.0,MONTHLY,2026-09-04,Entertainment,CANCELLED
+452,43,Disney+ Hotstar Super,899.0,YEARLY,2026-09-12,Entertainment,ACTIVE
+453,43,GitHub Copilot Individual,850.0,MONTHLY,2026-09-08,Education,ACTIVE
+454,43,YouTube Premium,189.0,MONTHLY,2026-09-20,Entertainment,ACTIVE
+455,43,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-17,Education,ACTIVE
+456,43,Google One 2TB Cloud,650.0,MONTHLY,2026-09-12,Utilities,CANCELLED
+457,43,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-17,Food,ACTIVE
+458,43,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-29,Healthcare,ACTIVE
+459,43,Amazon Prime Annual,1499.0,YEARLY,2026-09-19,Entertainment,CANCELLED
+460,43,Headspace Mindfulness,1499.0,YEARLY,2026-09-07,Healthcare,CANCELLED
+461,44,Disney+ Hotstar Super,899.0,YEARLY,2026-09-17,Entertainment,ACTIVE
+462,44,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-15,Utilities,ACTIVE
+463,44,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-17,Food,ACTIVE
+464,44,Google One 2TB Cloud,650.0,MONTHLY,2026-09-04,Utilities,ACTIVE
+465,44,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-21,Utilities,ACTIVE
+466,44,The Economist Digital,3500.0,YEARLY,2026-09-07,Education,CANCELLED
+467,44,Swiggy One Membership,299.0,MONTHLY,2026-08-31,Food,PAUSED
+468,44,Spotify Premium Duo,179.0,MONTHLY,2026-09-18,Entertainment,ACTIVE
+469,44,Headspace Mindfulness,1499.0,YEARLY,2026-09-19,Healthcare,ACTIVE
+470,44,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-06,Entertainment,ACTIVE
+471,45,Google One 2TB Cloud,650.0,MONTHLY,2026-09-07,Utilities,ACTIVE
+472,45,The Economist Digital,3500.0,YEARLY,2026-09-09,Education,ACTIVE
+473,45,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-19,Education,ACTIVE
+474,45,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-21,Utilities,ACTIVE
+475,45,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-22,Entertainment,ACTIVE
+476,45,Spotify Premium Duo,179.0,MONTHLY,2026-09-12,Entertainment,PAUSED
+477,45,GitHub Copilot Individual,850.0,MONTHLY,2026-09-22,Education,ACTIVE
+478,45,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-14,Entertainment,ACTIVE
+479,45,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-13,Food,ACTIVE
+480,46,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-15,Food,ACTIVE
+481,46,PlayStation Plus Deluxe,4999.0,YEARLY,2026-08-28,Entertainment,ACTIVE
+482,46,Spotify Premium Duo,179.0,MONTHLY,2026-09-20,Entertainment,ACTIVE
+483,46,Swiggy One Membership,299.0,MONTHLY,2026-09-10,Food,ACTIVE
+484,46,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-17,Utilities,ACTIVE
+485,46,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-21,Education,ACTIVE
+486,46,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-17,Healthcare,ACTIVE
+487,46,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-02,Entertainment,ACTIVE
+488,46,The Economist Digital,3500.0,YEARLY,2026-08-29,Education,ACTIVE
+489,46,YouTube Premium,189.0,MONTHLY,2026-08-30,Entertainment,ACTIVE
+490,46,GitHub Copilot Individual,850.0,MONTHLY,2026-09-09,Education,ACTIVE
+491,46,Disney+ Hotstar Super,899.0,YEARLY,2026-09-12,Entertainment,ACTIVE
+492,46,Google One 2TB Cloud,650.0,MONTHLY,2026-08-28,Utilities,ACTIVE
+493,46,Headspace Mindfulness,1499.0,YEARLY,2026-09-04,Healthcare,ACTIVE
+494,47,Blinkit Delivery Pass,99.0,MONTHLY,2026-08-30,Food,ACTIVE
+495,47,PlayStation Plus Deluxe,4999.0,YEARLY,2026-08-28,Entertainment,ACTIVE
+496,47,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-18,Education,ACTIVE
+497,47,The Economist Digital,3500.0,YEARLY,2026-09-12,Education,ACTIVE
+498,47,Amazon Prime Annual,1499.0,YEARLY,2026-08-29,Entertainment,PAUSED
+499,47,Spotify Premium Duo,179.0,MONTHLY,2026-09-19,Entertainment,ACTIVE
+500,47,GitHub Copilot Individual,850.0,MONTHLY,2026-09-04,Education,ACTIVE
+501,47,Disney+ Hotstar Super,899.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+502,47,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-23,Utilities,ACTIVE
+503,48,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-10,Utilities,ACTIVE
+504,48,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-22,Food,ACTIVE
+505,48,Netflix 4K Premium Plan,649.0,MONTHLY,2026-08-30,Entertainment,ACTIVE
+506,48,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-21,Entertainment,PAUSED
+507,48,YouTube Premium,189.0,MONTHLY,2026-09-20,Entertainment,ACTIVE
+508,48,Disney+ Hotstar Super,899.0,YEARLY,2026-09-17,Entertainment,ACTIVE
+509,48,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-09,Education,ACTIVE
+510,48,Swiggy One Membership,299.0,MONTHLY,2026-09-23,Food,ACTIVE
+511,48,Apple iCloud+ 200GB,219.0,MONTHLY,2026-08-30,Utilities,ACTIVE
+512,49,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-18,Entertainment,ACTIVE
+513,49,Swiggy One Membership,299.0,MONTHLY,2026-09-06,Food,ACTIVE
+514,49,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-03,Entertainment,ACTIVE
+515,49,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-31,Healthcare,ACTIVE
+516,49,Spotify Premium Duo,179.0,MONTHLY,2026-08-31,Entertainment,ACTIVE
+517,49,GitHub Copilot Individual,850.0,MONTHLY,2026-09-06,Education,PAUSED
+518,49,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-08-28,Education,CANCELLED
+519,49,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-15,Utilities,ACTIVE
+520,49,YouTube Premium,189.0,MONTHLY,2026-09-03,Entertainment,ACTIVE
+521,49,Amazon Prime Annual,1499.0,YEARLY,2026-08-31,Entertainment,ACTIVE
+522,49,The Economist Digital,3500.0,YEARLY,2026-09-17,Education,ACTIVE
+523,50,Cult.fit Fitness Pass,14500.0,YEARLY,2026-08-31,Healthcare,ACTIVE
+524,50,Disney+ Hotstar Super,899.0,YEARLY,2026-09-23,Entertainment,ACTIVE
+525,50,Headspace Mindfulness,1499.0,YEARLY,2026-09-19,Healthcare,ACTIVE
+526,50,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-15,Entertainment,ACTIVE
+527,50,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-10,Utilities,ACTIVE
+528,50,Google One 2TB Cloud,650.0,MONTHLY,2026-08-31,Utilities,ACTIVE
+529,50,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-06,Entertainment,ACTIVE
+530,50,Swiggy One Membership,299.0,MONTHLY,2026-09-04,Food,ACTIVE
+531,51,Netflix 4K Premium Plan,649.0,MONTHLY,2026-09-13,Entertainment,ACTIVE
+532,51,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-14,Food,ACTIVE
+533,51,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-02,Utilities,ACTIVE
+534,51,Amazon Prime Annual,1499.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+535,51,The Economist Digital,3500.0,YEARLY,2026-09-09,Education,ACTIVE
+536,51,Swiggy One Membership,299.0,MONTHLY,2026-09-01,Food,ACTIVE
+537,51,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-08-29,Education,ACTIVE
+538,51,Disney+ Hotstar Super,899.0,YEARLY,2026-09-10,Entertainment,ACTIVE
+539,51,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-01,Utilities,ACTIVE
+540,51,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-11,Healthcare,ACTIVE
+541,52,GitHub Copilot Individual,850.0,MONTHLY,2026-09-23,Education,ACTIVE
+542,52,Disney+ Hotstar Super,899.0,YEARLY,2026-09-21,Entertainment,CANCELLED
+543,52,PlayStation Plus Deluxe,4999.0,YEARLY,2026-09-03,Entertainment,ACTIVE
+544,52,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-03,Utilities,ACTIVE
+545,52,Spotify Premium Duo,179.0,MONTHLY,2026-09-06,Entertainment,ACTIVE
+546,52,The Economist Digital,3500.0,YEARLY,2026-09-20,Education,ACTIVE
+547,52,Netflix 4K Premium Plan,649.0,MONTHLY,2026-08-28,Entertainment,ACTIVE
+548,52,Google One 2TB Cloud,650.0,MONTHLY,2026-09-13,Utilities,ACTIVE
+549,52,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-07,Utilities,ACTIVE
+550,52,YouTube Premium,189.0,MONTHLY,2026-09-20,Entertainment,CANCELLED
+551,52,Amazon Prime Annual,1499.0,YEARLY,2026-09-05,Entertainment,ACTIVE
+552,52,Headspace Mindfulness,1499.0,YEARLY,2026-09-04,Healthcare,ACTIVE
+553,52,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-04,Healthcare,ACTIVE
+554,52,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-19,Food,ACTIVE
+555,53,PlayStation Plus Deluxe,4999.0,YEARLY,2026-08-28,Entertainment,ACTIVE
+556,53,Amazon Prime Annual,1499.0,YEARLY,2026-09-02,Entertainment,ACTIVE
+557,53,Disney+ Hotstar Super,899.0,YEARLY,2026-09-11,Entertainment,ACTIVE
+558,53,ChatGPT Plus Subscription,1999.0,MONTHLY,2026-09-09,Education,ACTIVE
+559,53,Google One 2TB Cloud,650.0,MONTHLY,2026-08-28,Utilities,ACTIVE
+560,53,Blinkit Delivery Pass,99.0,MONTHLY,2026-09-13,Food,ACTIVE
+561,53,GitHub Copilot Individual,850.0,MONTHLY,2026-08-31,Education,ACTIVE
+562,53,Cult.fit Fitness Pass,14500.0,YEARLY,2026-09-12,Healthcare,ACTIVE
+563,53,YouTube Premium,189.0,MONTHLY,2026-09-07,Entertainment,ACTIVE
+564,53,Spotify Premium Duo,179.0,MONTHLY,2026-09-12,Entertainment,ACTIVE
+565,53,Headspace Mindfulness,1499.0,YEARLY,2026-09-19,Healthcare,ACTIVE
+566,53,The Economist Digital,3500.0,YEARLY,2026-09-07,Education,ACTIVE
+567,53,Apple iCloud+ 200GB,219.0,MONTHLY,2026-09-02,Utilities,ACTIVE
+568,53,Airtel Xstream Fiber,1199.0,MONTHLY,2026-09-18,Utilities,ACTIVE
